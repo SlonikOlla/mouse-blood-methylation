@@ -1,0 +1,15 @@
+{
+  "n_discovery": 141,
+  "ridge_alpha": 10,
+  "intercept_months": 18.858156204223633,
+  "per_cpg_min_depth": 5,
+  "min_cpg_fraction": 0.6666666666666666,
+  "min_adult_months": 3,
+  "predictor_min_regions": 16,
+  "replication_min_fraction_with_window": 0.8,
+  "atlas_rule": "original age FDR <= .05 and at least 8 methylation percentage points per 24 months",
+  "primary_stratum": "independent untreated adult male C57BL/6J whole blood",
+  "secondary": "female and other verified strains analyzed separately when age series permits",
+  "replication_test": "directional HC3 age slope; BH across analyzable frozen atlas; test eligibility based on coverage before looking at outcomes; adjust recorded sequencing batch if identifiable",
+  "missing_predictor": "frozen discovery training mean"
+}

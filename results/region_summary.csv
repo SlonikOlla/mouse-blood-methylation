@@ -1,0 +1,6 @@
+stratum,mice,age_min,age_max,regions_tested,regions_same_direction,regions_q_le_05,spearman_effects
+primary_B6_adult_male,16,10.0,20.0,152,102,3,0.10049617616304102
+secondary_B6_adult_female,12,11.1111,21.2766,161,158,17,0.353416149068323
+sensitivity_B6_male_ages_2_plus,21,2.60047,20.0,153,104,4,0.15436318067897012
+sensitivity_B6_female_ages_2_plus,19,2.0,21.2766,159,159,62,0.40150167184141394
+exploratory_BALB_adult,18,10.0,20.0,0,0,0,
