@@ -1,0 +1,256 @@
+title,geo_accession,tissue,strain,age (years),gender,genetic condition,diet,supplementary_file_1
+20D02,GSM2132712,whole blood,C57BL/6,0.67,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132712/suppl/GSM2132712_20D02.overlap.txt.gz
+20D03,GSM2132713,whole blood,C57BL/6,0.67,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132713/suppl/GSM2132713_20D03.overlap.txt.gz
+20D04,GSM2132714,whole blood,C57BL/6,0.67,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132714/suppl/GSM2132714_20D04.overlap.txt.gz
+20D05,GSM2132715,whole blood,C57BL/6,0.67,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132715/suppl/GSM2132715_20D05.overlap.txt.gz
+20D06,GSM2132716,whole blood,C57BL/6,0.67,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132716/suppl/GSM2132716_20D06.overlap.txt.gz
+20D07,GSM2132717,whole blood,C57BL/6,0.67,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132717/suppl/GSM2132717_20D07.overlap.txt.gz
+35D01,GSM2132718,whole blood,C57BL/6,1.17,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132718/suppl/GSM2132718_35D01.overlap.txt.gz
+35D02,GSM2132719,whole blood,C57BL/6,1.17,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132719/suppl/GSM2132719_35D02.overlap.txt.gz
+35D04,GSM2132720,whole blood,C57BL/6,1.17,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132720/suppl/GSM2132720_35D04.overlap.txt.gz
+35D05,GSM2132721,whole blood,C57BL/6,1.17,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132721/suppl/GSM2132721_35D05.overlap.txt.gz
+35D06,GSM2132722,whole blood,C57BL/6,1.17,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132722/suppl/GSM2132722_35D06.overlap.txt.gz
+35D07,GSM2132723,whole blood,C57BL/6,1.17,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132723/suppl/GSM2132723_35D07.overlap.txt.gz
+B6_CR1001,GSM2132724,whole blood,C57BL/6,10,Male,Wild Type,Calorie Restricted,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132724/suppl/GSM2132724_b6_cr1001.overlap.txt.gz
+B6_CR1002,GSM2132725,whole blood,C57BL/6,10,Male,Wild Type,Calorie Restricted,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132725/suppl/GSM2132725_b6_CR1002.overlap.txt.gz
+B6_CR1003,GSM2132726,whole blood,C57BL/6,10,Male,Wild Type,Calorie Restricted,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132726/suppl/GSM2132726_b6_cr1003.overlap.txt.gz
+B6_CR1004,GSM2132727,whole blood,C57BL/6,10,Male,Wild Type,Calorie Restricted,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132727/suppl/GSM2132727_b6_cr1004.overlap.txt.gz
+B6_CR1005,GSM2132728,whole blood,C57BL/6,10,Male,Wild Type,Calorie Restricted,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132728/suppl/GSM2132728_b6_cr1005.overlap.txt.gz
+B6_CR1801,GSM2132729,whole blood,C57BL/6,18,Male,Wild Type,Calorie Restricted,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132729/suppl/GSM2132729_b6_cr1801.overlap.txt.gz
+B6_CR1802,GSM2132730,whole blood,C57BL/6,18,Male,Wild Type,Calorie Restricted,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132730/suppl/GSM2132730_b6_cr1802.overlap.txt.gz
+B6_CR1803,GSM2132731,whole blood,C57BL/6,18,Male,Wild Type,Calorie Restricted,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132731/suppl/GSM2132731_B6_cr1803.overlap.txt.gz
+B6_CR1804,GSM2132732,whole blood,C57BL/6,18,Male,Wild Type,Calorie Restricted,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132732/suppl/GSM2132732_b6_cr1804.overlap.txt.gz
+B6_CR1805,GSM2132733,whole blood,C57BL/6,18,Male,Wild Type,Calorie Restricted,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132733/suppl/GSM2132733_b6_cr1805.overlap.txt.gz
+B6_CR2301,GSM2132734,whole blood,C57BL/6,23,Male,Wild Type,Calorie Restricted,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132734/suppl/GSM2132734_b6_cr2301.overlap.txt.gz
+B6_CR2302,GSM2132735,whole blood,C57BL/6,23,Male,Wild Type,Calorie Restricted,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132735/suppl/GSM2132735_b6_cr2302.overlap.txt.gz
+B6_CR2303,GSM2132736,whole blood,C57BL/6,23,Male,Wild Type,Calorie Restricted,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132736/suppl/GSM2132736_b6_cr2303.overlap.txt.gz
+B6_CR2304,GSM2132737,whole blood,C57BL/6,23,Male,Wild Type,Calorie Restricted,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132737/suppl/GSM2132737_B6_cr2304.overlap.txt.gz
+B6_CR2305,GSM2132738,whole blood,C57BL/6,23,Male,Wild Type,Calorie Restricted,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132738/suppl/GSM2132738_B6_cr2305.overlap.txt.gz
+B6_CR2701,GSM2132739,whole blood,C57BL/6,27,Male,Wild Type,Calorie Restricted,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132739/suppl/GSM2132739_b6_cr2701.overlap.txt.gz
+B6_CR2702,GSM2132740,whole blood,C57BL/6,27,Male,Wild Type,Calorie Restricted,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132740/suppl/GSM2132740_b6_CR2702.overlap.txt.gz
+B6_CR2703,GSM2132741,whole blood,C57BL/6,27,Male,Wild Type,Calorie Restricted,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132741/suppl/GSM2132741_b6_cr2703.overlap.txt.gz
+B6_CR2704,GSM2132742,whole blood,C57BL/6,27,Male,Wild Type,Calorie Restricted,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132742/suppl/GSM2132742_b6_cr2704.overlap.txt.gz
+B6_CR2705,GSM2132743,whole blood,C57BL/6,27,Male,Wild Type,Calorie Restricted,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132743/suppl/GSM2132743_b6_cr2705.overlap.txt.gz
+B6D2F1_2001,GSM2132744,whole blood,B6D2F1,20,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132744/suppl/GSM2132744_b6d2f1_2001.overlap.txt.gz
+B6D2F1_2002,GSM2132745,whole blood,B6D2F1,20,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132745/suppl/GSM2132745_b6d2f1_2002.overlap.txt.gz
+B6D2F1_2003,GSM2132746,whole blood,B6D2F1,20,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132746/suppl/GSM2132746_b6d2f1_2003.overlap.txt.gz
+B6D2F1_2004,GSM2132747,whole blood,B6D2F1,20,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132747/suppl/GSM2132747_b6d2f1_2004.overlap.txt.gz
+B6D2F1_2005,GSM2132748,whole blood,B6D2F1,20,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132748/suppl/GSM2132748_b6d2f1_2005.overlap.txt.gz
+B6D2F1_2701,GSM2132749,whole blood,B6D2F1,27,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132749/suppl/GSM2132749_b6d2f1_2701.overlap.txt.gz
+B6D2F1_2702,GSM2132750,whole blood,B6D2F1,27,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132750/suppl/GSM2132750_b6d2f1_2702.overlap.txt.gz
+B6D2F1_2703,GSM2132751,whole blood,B6D2F1,27,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132751/suppl/GSM2132751_b6d2f1_2703.overlap.txt.gz
+B6D2F1_2704,GSM2132752,whole blood,B6D2F1,27,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132752/suppl/GSM2132752_b6d2f1_2704.overlap.txt.gz
+B6D2F1_2705,GSM2132753,whole blood,B6D2F1,27,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132753/suppl/GSM2132753_b6d2f1_2705.overlap.txt.gz
+B6D2F1_CR2101,GSM2132754,whole blood,B6D2F1,21,Male,Wild Type,Calorie Restricted,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132754/suppl/GSM2132754_b6d2f1_CR2101.overlap.txt.gz
+B6D2F1_CR2102,GSM2132755,whole blood,B6D2F1,21,Male,Wild Type,Calorie Restricted,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132755/suppl/GSM2132755_b6d2f1_cr2102.overlap.txt.gz
+B6D2F1_CR2103,GSM2132756,whole blood,B6D2F1,21,Male,Wild Type,Calorie Restricted,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132756/suppl/GSM2132756_b6d2f1_cr2103.overlap.txt.gz
+B6D2F1_CR2104,GSM2132757,whole blood,B6D2F1,21,Male,Wild Type,Calorie Restricted,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132757/suppl/GSM2132757_b6d2f1_cr2104.overlap.txt.gz
+B6D2F1_CR2105,GSM2132758,whole blood,B6D2F1,21,Male,Wild Type,Calorie Restricted,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132758/suppl/GSM2132758_b6d2f1_cr2105.overlap.txt.gz
+b6d2f1_CR2106,GSM2132759,whole blood,B6D2F1,21,Male,Wild Type,Calorie Restricted,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132759/suppl/GSM2132759_b6d2f1_cr2106.overlap.txt.gz
+b6d2f1_CR2107,GSM2132760,whole blood,B6D2F1,21,Male,Wild Type,Calorie Restricted,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132760/suppl/GSM2132760_b6d2f1_cr2107.overlap.txt.gz
+B6D2F1_CR2701,GSM2132761,whole blood,B6D2F1,27,Male,Wild Type,Calorie Restricted,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132761/suppl/GSM2132761_b6d2f1_cr2701.overlap.txt.gz
+B6D2F1_CR2702,GSM2132762,whole blood,B6D2F1,27,Male,Wild Type,Calorie Restricted,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132762/suppl/GSM2132762_b6d2f1_cr2702.overlap.txt.gz
+B6D2F1_CR2703,GSM2132763,whole blood,B6D2F1,27,Male,Wild Type,Calorie Restricted,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132763/suppl/GSM2132763_b6d2f1_cr2703.overlap.txt.gz
+B6D2F1_CR2704,GSM2132764,whole blood,B6D2F1,27,Male,Wild Type,Calorie Restricted,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132764/suppl/GSM2132764_b6d2f1_CR2704.overlap.txt.gz
+B6D2F1_CR2705,GSM2132765,whole blood,B6D2F1,27,Male,Wild Type,Calorie Restricted,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132765/suppl/GSM2132765_b6d2f1_cr2705.overlap.txt.gz
+DW1,GSM2132766,whole blood,(DW/J x C3H/HEJ)/F2,6,Female,Snell Dwarf Control,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132766/suppl/GSM2132766_DW1.overlap.txt.gz
+DW11,GSM2132767,whole blood,(DW/J x C3H/HEJ)/F2,6,Female,Snell Dwarf Control,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132767/suppl/GSM2132767_DW11.overlap.txt.gz
+DW12,GSM2132768,whole blood,(DW/J x C3H/HEJ)/F2,6,Female,Snell Dwarf,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132768/suppl/GSM2132768_DW12.overlap.txt.gz
+DW13,GSM2132769,whole blood,(DW/J x C3H/HEJ)/F2,6,Female,Snell Dwarf Control,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132769/suppl/GSM2132769_DW13.overlap.txt.gz
+DW2,GSM2132770,whole blood,(DW/J x C3H/HEJ)/F2,6,Female,Snell Dwarf,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132770/suppl/GSM2132770_DW2.overlap.txt.gz
+DW23,GSM2132771,whole blood,(DW/J x C3H/HEJ)/F2,6,Male,Snell Dwarf Control,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132771/suppl/GSM2132771_DW23.overlap.txt.gz
+DW24,GSM2132772,whole blood,(DW/J x C3H/HEJ)/F2,6,Male,Snell Dwarf,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132772/suppl/GSM2132772_DW24.overlap.txt.gz
+DW25,GSM2132773,whole blood,(DW/J x C3H/HEJ)/F2,6,Male,Snell Dwarf Control,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132773/suppl/GSM2132773_DW25.overlap.txt.gz
+DW27,GSM2132774,whole blood,(DW/J x C3H/HEJ)/F2,6,Male,Snell Dwarf Control,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132774/suppl/GSM2132774_DW27.overlap.txt.gz
+DW28,GSM2132775,whole blood,(DW/J x C3H/HEJ)/F2,6,Male,Snell Dwarf,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132775/suppl/GSM2132775_DW28.overlap.txt.gz
+DW3,GSM2132776,whole blood,(DW/J x C3H/HEJ)/F2,6,Male,Snell Dwarf Control,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132776/suppl/GSM2132776_DW3.overlap.txt.gz
+DW30,GSM2132777,whole blood,(DW/J x C3H/HEJ)/F2,6,Male,Snell Dwarf,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132777/suppl/GSM2132777_DW30.overlap.txt.gz
+DW31,GSM2132778,whole blood,(DW/J x C3H/HEJ)/F2,5,Male,Snell Dwarf Control,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132778/suppl/GSM2132778_DW31.overlap.txt.gz
+DW32,GSM2132779,whole blood,(DW/J x C3H/HEJ)/F2,5,Male,Snell Dwarf,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132779/suppl/GSM2132779_DW32.overlap.txt.gz
+DW33,GSM2132780,whole blood,(DW/J x C3H/HEJ)/F2,5,Male,Snell Dwarf Control,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132780/suppl/GSM2132780_DW33.overlap.txt.gz
+DW34,GSM2132781,whole blood,(DW/J x C3H/HEJ)/F2,5,Male,Snell Dwarf,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132781/suppl/GSM2132781_DW34.overlap.txt.gz
+DW4,GSM2132782,whole blood,(DW/J x C3H/HEJ)/F2,6,Male,Snell Dwarf,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132782/suppl/GSM2132782_DW4.overlap.txt.gz
+DW5,GSM2132783,whole blood,(DW/J x C3H/HEJ)/F2,6,Female,Snell Dwarf Control,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132783/suppl/GSM2132783_DW5.overlap.txt.gz
+DW6,GSM2132784,whole blood,(DW/J x C3H/HEJ)/F2,6,Female,Snell Dwarf,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132784/suppl/GSM2132784_DW6.overlap.txt.gz
+DW7,GSM2132785,whole blood,(DW/J x C3H/HEJ)/F2,6,Female,Snell Dwarf Control,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132785/suppl/GSM2132785_DW7.overlap.txt.gz
+DW8,GSM2132786,whole blood,(DW/J x C3H/HEJ)/F2,6,Female,Snell Dwarf,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132786/suppl/GSM2132786_DW8.overlap.txt.gz
+DW9,GSM2132787,whole blood,(DW/J x C3H/HEJ)/F2,6,Male,Snell Dwarf Control,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132787/suppl/GSM2132787_DW9.overlap.txt.gz
+GX2455,GSM2132788,whole blood,(C57BL/6J x BALB/cByJ)/F2,6,Female,GHRKO WT,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132788/suppl/GSM2132788_GX2455.overlap.txt.gz
+GX2464,GSM2132789,whole blood,(C57BL/6J x BALB/cByJ)/F2,6,Female,GHRKO,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132789/suppl/GSM2132789_GX2464.overlap.txt.gz
+GX2465,GSM2132790,whole blood,(C57BL/6J x BALB/cByJ)/F2,6,Female,GHRKO WT,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132790/suppl/GSM2132790_GX2465.overlap.txt.gz
+GX2466,GSM2132791,whole blood,(C57BL/6J x BALB/cByJ)/F2,6,Female,GHRKO,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132791/suppl/GSM2132791_GX2466.overlap.txt.gz
+GX2467,GSM2132792,whole blood,(C57BL/6J x BALB/cByJ)/F2,6,Female,GHRKO,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132792/suppl/GSM2132792_GX2467.overlap.txt.gz
+GX2468,GSM2132793,whole blood,(C57BL/6J x BALB/cByJ)/F2,6,Male,GHRKO,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132793/suppl/GSM2132793_GX2468.overlap.txt.gz
+GX2470,GSM2132794,whole blood,(C57BL/6J x BALB/cByJ)/F2,6,Male,GHRKO,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132794/suppl/GSM2132794_GX2470.overlap.txt.gz
+GX2471,GSM2132795,whole blood,(C57BL/6J x BALB/cByJ)/F2,6,Male,GHRKO,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132795/suppl/GSM2132795_GX2471.overlap.txt.gz
+GX2472,GSM2132796,whole blood,(C57BL/6J x BALB/cByJ)/F2,6,Male,GHRKO WT,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132796/suppl/GSM2132796_GX2472.overlap.txt.gz
+GX2474,GSM2132797,whole blood,(C57BL/6J x BALB/cByJ)/F2,6,Female,GHRKO,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132797/suppl/GSM2132797_GX2474.overlap.txt.gz
+GX2479,GSM2132798,whole blood,(C57BL/6J x BALB/cByJ)/F2,6,Male,GHRKO WT,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132798/suppl/GSM2132798_GX2479.overlap.txt.gz
+GX2481,GSM2132799,whole blood,(C57BL/6J x BALB/cByJ)/F2,6,Female,GHRKO WT,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132799/suppl/GSM2132799_GX2481.overlap.txt.gz
+GX2483,GSM2132800,whole blood,(C57BL/6J x BALB/cByJ)/F2,6,Female,GHRKO,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132800/suppl/GSM2132800_GX2483.overlap.txt.gz
+GX2517,GSM2132801,whole blood,(C57BL/6J x BALB/cByJ)/F2,6,Male,GHRKO,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132801/suppl/GSM2132801_GX2517.overlap.txt.gz
+GX2518,GSM2132802,whole blood,(C57BL/6J x BALB/cByJ)/F2,6,Male,GHRKO,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132802/suppl/GSM2132802_GX2518.overlap.txt.gz
+GX2519,GSM2132803,whole blood,(C57BL/6J x BALB/cByJ)/F2,6,Male,GHRKO WT,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132803/suppl/GSM2132803_GX2519.overlap.txt.gz
+GX2521,GSM2132804,whole blood,(C57BL/6J x BALB/cByJ)/F2,6,Male,GHRKO,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132804/suppl/GSM2132804_GX2521.overlap.txt.gz
+GX2522,GSM2132805,whole blood,(C57BL/6J x BALB/cByJ)/F2,6,Male,GHRKO WT,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132805/suppl/GSM2132805_GX2522.overlap.txt.gz
+GX2582,GSM2132806,whole blood,(C57BL/6J x BALB/cByJ)/F2,6,Male,GHRKO,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132806/suppl/GSM2132806_GX2582.overlap.txt.gz
+GX2584,GSM2132807,whole blood,(C57BL/6J x BALB/cByJ)/F2,6,Male,GHRKO WT,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132807/suppl/GSM2132807_Gx2584.overlap.txt.gz
+GX2595,GSM2132808,whole blood,(C57BL/6J x BALB/cByJ)/F2,6,Male,GHRKO WT,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132808/suppl/GSM2132808_GX2595.overlap.txt.gz
+GX2596,GSM2132809,whole blood,(C57BL/6J x BALB/cByJ)/F2,6,Male,GHRKO,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132809/suppl/GSM2132809_GX2596.overlap.txt.gz
+GX2623,GSM2132810,whole blood,(C57BL/6J x BALB/cByJ)/F2,6,Male,GHRKO WT,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132810/suppl/GSM2132810_GX2623.overlap.txt.gz
+GX2627,GSM2132811,whole blood,(C57BL/6J x BALB/cByJ)/F2,6,Male,GHRKO,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132811/suppl/GSM2132811_GX2627.overlap.txt.gz
+GX2638,GSM2132812,whole blood,(C57BL/6J x BALB/cByJ)/F2,6,Male,GHRKO WT,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132812/suppl/GSM2132812_GX2638.overlap.txt.gz
+GX2642,GSM2132813,whole blood,(C57BL/6J x BALB/cByJ)/F2,6,Female,GHRKO,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132813/suppl/GSM2132813_GX2642.overlap.txt.gz
+K1,GSM2132814,Primary Renal Fibroblasts,"Kidney Fibroblasts, C57BL/6",2.5 (at isolation),Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132814/suppl/GSM2132814_k1.overlap.txt.gz
+K2,GSM2132815,Primary Renal Fibroblasts,"Kidney Fibroblasts, C57BL/6",2.5 (at isolation),Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132815/suppl/GSM2132815_k2.overlap.txt.gz
+K3,GSM2132816,Primary Renal Fibroblasts,"Kidney Fibroblasts, C57BL/6",2.5 (at isolation),Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132816/suppl/GSM2132816_k3.overlap.txt.gz
+L1,GSM2132817,Primary Lung Fibroblasts,"Lung Fibroblasts, C57BL/6",2.5 (at isolation),Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132817/suppl/GSM2132817_L1.overlap.txt.gz
+L2,GSM2132818,Primary Lung Fibroblasts,"Lung Fibroblasts, C57BL/6",2.5 (at isolation),Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132818/suppl/GSM2132818_L2.overlap.txt.gz
+L3,GSM2132819,Primary Lung Fibroblasts,"Lung Fibroblasts, C57BL/6",2.5 (at isolation),Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132819/suppl/GSM2132819_L3.overlap.txt.gz
+M0301,GSM2132820,whole blood,C57BL/6,3,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132820/suppl/GSM2132820_M0301.overlap.txt.gz
+M0302,GSM2132821,whole blood,C57BL/6,3,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132821/suppl/GSM2132821_M0302.overlap.txt.gz
+M0303,GSM2132822,whole blood,C57BL/6,3,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132822/suppl/GSM2132822_M0303.overlap.txt.gz
+M0304,GSM2132823,whole blood,C57BL/6,3,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132823/suppl/GSM2132823_M0304.overlap.txt.gz
+M0305,GSM2132824,whole blood,C57BL/6,3,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132824/suppl/GSM2132824_M0305.overlap.txt.gz
+M0306,GSM2132825,whole blood,C57BL/6,3,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132825/suppl/GSM2132825_M0306.overlap.txt.gz
+M0308,GSM2132826,whole blood,C57BL/6,3,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132826/suppl/GSM2132826_M0308.overlap.txt.gz
+M0309,GSM2132827,whole blood,C57BL/6,3,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132827/suppl/GSM2132827_M0309.overlap.txt.gz
+M0310,GSM2132828,whole blood,C57BL/6,3,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132828/suppl/GSM2132828_M0310.overlap.txt.gz
+M0401,GSM2132829,whole blood,C57BL/6,4,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132829/suppl/GSM2132829_M0401.overlap.txt.gz
+M0402,GSM2132830,whole blood,C57BL/6,4,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132830/suppl/GSM2132830_M0402.overlap.txt.gz
+M0403,GSM2132831,whole blood,C57BL/6,4,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132831/suppl/GSM2132831_M0403.overlap.txt.gz
+M0404,GSM2132832,whole blood,C57BL/6,4,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132832/suppl/GSM2132832_M0404.overlap.txt.gz
+M0405,GSM2132833,whole blood,C57BL/6,4,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132833/suppl/GSM2132833_M0405.overlap.txt.gz
+M0406,GSM2132834,whole blood,C57BL/6,4,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132834/suppl/GSM2132834_M0406.overlap.txt.gz
+M0407,GSM2132835,whole blood,C57BL/6,4,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132835/suppl/GSM2132835_M0407.overlap.txt.gz
+M0409,GSM2132836,whole blood,C57BL/6,4,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132836/suppl/GSM2132836_M0409.overlap.txt.gz
+M0410,GSM2132837,whole blood,C57BL/6,4,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132837/suppl/GSM2132837_M0410.overlap.txt.gz
+M0601,GSM2132838,whole blood,C57BL/6,6,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132838/suppl/GSM2132838_M0601.overlap.txt.gz
+M0603,GSM2132839,whole blood,C57BL/6,6,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132839/suppl/GSM2132839_M0603.overlap.txt.gz
+M0604,GSM2132840,whole blood,C57BL/6,6,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132840/suppl/GSM2132840_M0604.overlap.txt.gz
+M0605,GSM2132841,whole blood,C57BL/6,6,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132841/suppl/GSM2132841_M0605.overlap.txt.gz
+M0606,GSM2132842,whole blood,C57BL/6,6,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132842/suppl/GSM2132842_M0606.overlap.txt.gz
+M0607,GSM2132843,whole blood,C57BL/6,6,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132843/suppl/GSM2132843_M0607.overlap.txt.gz
+M0608,GSM2132844,whole blood,C57BL/6,6,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132844/suppl/GSM2132844_M0608.overlap.txt.gz
+M0609,GSM2132845,whole blood,C57BL/6,6,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132845/suppl/GSM2132845_M0609.overlap.txt.gz
+M0610,GSM2132846,whole blood,C57BL/6,6,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132846/suppl/GSM2132846_M0610.overlap.txt.gz
+M0801,GSM2132847,whole blood,C57BL/6,8,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132847/suppl/GSM2132847_M0801.overlap.txt.gz
+M0802,GSM2132848,whole blood,C57BL/6,8,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132848/suppl/GSM2132848_M0802.overlap.txt.gz
+M0803,GSM2132849,whole blood,C57BL/6,8,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132849/suppl/GSM2132849_M0803.overlap.txt.gz
+M0804,GSM2132850,whole blood,C57BL/6,8,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132850/suppl/GSM2132850_M0804.overlap.txt.gz
+M0805,GSM2132851,whole blood,C57BL/6,8,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132851/suppl/GSM2132851_M0805.overlap.txt.gz
+M0806,GSM2132852,whole blood,C57BL/6,8,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132852/suppl/GSM2132852_M0806.overlap.txt.gz
+M0807,GSM2132853,whole blood,C57BL/6,8,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132853/suppl/GSM2132853_M0807.overlap.txt.gz
+M0808,GSM2132854,whole blood,C57BL/6,8,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132854/suppl/GSM2132854_M0808.overlap.txt.gz
+M0810,GSM2132855,whole blood,C57BL/6,8,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132855/suppl/GSM2132855_M0810.overlap.txt.gz
+M10_7501,GSM2132856,whole blood,C57BL/6,10,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132856/suppl/GSM2132856_M10_7501.overlap.txt.gz
+M10_7502,GSM2132857,whole blood,C57BL/6,10,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132857/suppl/GSM2132857_M10_7502.overlap.txt.gz
+M10_7504,GSM2132858,whole blood,C57BL/6,10,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132858/suppl/GSM2132858_M10_7504.overlap.txt.gz
+M10_7505,GSM2132859,whole blood,C57BL/6,10,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132859/suppl/GSM2132859_M10_7505.overlap.txt.gz
+M10_7506,GSM2132860,whole blood,C57BL/6,10,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132860/suppl/GSM2132860_M10_7506.overlap.txt.gz
+M10_7507,GSM2132861,whole blood,C57BL/6,10,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132861/suppl/GSM2132861_M10_7507.overlap.txt.gz
+M10_7508,GSM2132862,whole blood,C57BL/6,10,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132862/suppl/GSM2132862_M10_7508.overlap.txt.gz
+M10_7509,GSM2132863,whole blood,C57BL/6,10,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132863/suppl/GSM2132863_M10_7509.overlap.txt.gz
+M10_7510,GSM2132864,whole blood,C57BL/6,10,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132864/suppl/GSM2132864_M10_7510.overlap.txt.gz
+M1201,GSM2132865,whole blood,C57BL/6,12,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132865/suppl/GSM2132865_M1201.overlap.txt.gz
+M1202,GSM2132866,whole blood,C57BL/6,12,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132866/suppl/GSM2132866_M1202.overlap.txt.gz
+M1203,GSM2132867,whole blood,C57BL/6,12,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132867/suppl/GSM2132867_M1203.overlap.txt.gz
+M1204,GSM2132868,whole blood,C57BL/6,12,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132868/suppl/GSM2132868_M1204.overlap.txt.gz
+M1205,GSM2132869,whole blood,C57BL/6,12,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132869/suppl/GSM2132869_M1205.overlap.txt.gz
+M1206,GSM2132870,whole blood,C57BL/6,12,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132870/suppl/GSM2132870_M1206.overlap.txt.gz
+M1207,GSM2132871,whole blood,C57BL/6,12,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132871/suppl/GSM2132871_M1207.overlap.txt.gz
+M1208,GSM2132872,whole blood,C57BL/6,12,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132872/suppl/GSM2132872_M1208.overlap.txt.gz
+M1209,GSM2132873,whole blood,C57BL/6,12,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132873/suppl/GSM2132873_M1209.overlap.txt.gz
+M1210,GSM2132874,whole blood,C57BL/6,12,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132874/suppl/GSM2132874_M1210.overlap.txt.gz
+M1601,GSM2132875,whole blood,C57BL/6,16,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132875/suppl/GSM2132875_M1601.overlap.txt.gz
+M1602,GSM2132876,whole blood,C57BL/6,16,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132876/suppl/GSM2132876_M1602.overlap.txt.gz
+M1603,GSM2132877,whole blood,C57BL/6,16,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132877/suppl/GSM2132877_M1603.overlap.txt.gz
+M1605,GSM2132878,whole blood,C57BL/6,16,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132878/suppl/GSM2132878_M1605.overlap.txt.gz
+M1606,GSM2132879,whole blood,C57BL/6,16,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132879/suppl/GSM2132879_M1606.overlap.txt.gz
+M1607,GSM2132880,whole blood,C57BL/6,16,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132880/suppl/GSM2132880_M1607.overlap.txt.gz
+M1608,GSM2132881,whole blood,C57BL/6,16,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132881/suppl/GSM2132881_M1608.overlap.txt.gz
+M1609,GSM2132882,whole blood,C57BL/6,16,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132882/suppl/GSM2132882_M1609.overlap.txt.gz
+M1610,GSM2132883,whole blood,C57BL/6,16,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132883/suppl/GSM2132883_M1610.overlap.txt.gz
+M2001,GSM2132884,whole blood,C57BL/6,20,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132884/suppl/GSM2132884_M2001.overlap.txt.gz
+M2003,GSM2132885,whole blood,C57BL/6,20,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132885/suppl/GSM2132885_M2003.overlap.txt.gz
+M2004,GSM2132886,whole blood,C57BL/6,20,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132886/suppl/GSM2132886_M2004.overlap.txt.gz
+M2005,GSM2132887,whole blood,C57BL/6,20,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132887/suppl/GSM2132887_M2005.overlap.txt.gz
+M2006,GSM2132888,whole blood,C57BL/6,20,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132888/suppl/GSM2132888_M2006.overlap.txt.gz
+M2007,GSM2132889,whole blood,C57BL/6,20,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132889/suppl/GSM2132889_M2007.overlap.txt.gz
+M2008,GSM2132890,whole blood,C57BL/6,20,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132890/suppl/GSM2132890_M2008.overlap.txt.gz
+M2009,GSM2132891,whole blood,C57BL/6,20,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132891/suppl/GSM2132891_M2009.overlap.txt.gz
+M2010,GSM2132892,whole blood,C57BL/6,20,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132892/suppl/GSM2132892_M2010.overlap.txt.gz
+M2201,GSM2132893,whole blood,C57BL/6,22,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132893/suppl/GSM2132893_M2201.overlap.txt.gz
+M2202,GSM2132894,whole blood,C57BL/6,22,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132894/suppl/GSM2132894_M2202.overlap.txt.gz
+M2203,GSM2132895,whole blood,C57BL/6,22,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132895/suppl/GSM2132895_M2203.overlap.txt.gz
+M2204,GSM2132896,whole blood,C57BL/6,22,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132896/suppl/GSM2132896_M2204.overlap.txt.gz
+M2205,GSM2132897,whole blood,C57BL/6,22,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132897/suppl/GSM2132897_M2205.overlap.txt.gz
+M2206,GSM2132898,whole blood,C57BL/6,22,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132898/suppl/GSM2132898_M2206.overlap.txt.gz
+M2208,GSM2132899,whole blood,C57BL/6,22,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132899/suppl/GSM2132899_M2208.overlap.txt.gz
+M2209,GSM2132900,whole blood,C57BL/6,22,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132900/suppl/GSM2132900_M2209.overlap.txt.gz
+M2210,GSM2132901,whole blood,C57BL/6,22,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132901/suppl/GSM2132901_M2210.overlap.txt.gz
+M2401,GSM2132902,whole blood,C57BL/6,24,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132902/suppl/GSM2132902_M2401.overlap.txt.gz
+M2402,GSM2132903,whole blood,C57BL/6,24,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132903/suppl/GSM2132903_M2402.overlap.txt.gz
+M2403,GSM2132904,whole blood,C57BL/6,24,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132904/suppl/GSM2132904_M2403.overlap.txt.gz
+M2404,GSM2132905,whole blood,C57BL/6,24,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132905/suppl/GSM2132905_M2404.overlap.txt.gz
+M2405,GSM2132906,whole blood,C57BL/6,24,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132906/suppl/GSM2132906_M2405.overlap.txt.gz
+M2407,GSM2132907,whole blood,C57BL/6,24,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132907/suppl/GSM2132907_M2407.overlap.txt.gz
+M2408,GSM2132908,whole blood,C57BL/6,24,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132908/suppl/GSM2132908_M2408.overlap.txt.gz
+M2409,GSM2132909,whole blood,C57BL/6,24,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132909/suppl/GSM2132909_M2409.overlap.txt.gz
+M2411,GSM2132910,whole blood,C57BL/6,24,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132910/suppl/GSM2132910_M2411.overlap.txt.gz
+M2601,GSM2132911,whole blood,C57BL/6,26,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132911/suppl/GSM2132911_M2601.overlap.txt.gz
+M2602,GSM2132912,whole blood,C57BL/6,26,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132912/suppl/GSM2132912_M2602.overlap.txt.gz
+M2603,GSM2132913,whole blood,C57BL/6,26,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132913/suppl/GSM2132913_M2603.overlap.txt.gz
+M2604,GSM2132914,whole blood,C57BL/6,26,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132914/suppl/GSM2132914_M2604.overlap.txt.gz
+M2605,GSM2132915,whole blood,C57BL/6,26,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132915/suppl/GSM2132915_M2605.overlap.txt.gz
+M2606,GSM2132916,whole blood,C57BL/6,26,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132916/suppl/GSM2132916_M2606.overlap.txt.gz
+M2607,GSM2132917,whole blood,C57BL/6,26,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132917/suppl/GSM2132917_M2607.overlap.txt.gz
+M2608,GSM2132918,whole blood,C57BL/6,26,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132918/suppl/GSM2132918_M2608.overlap.txt.gz
+M2609,GSM2132919,whole blood,C57BL/6,26,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132919/suppl/GSM2132919_M2609.overlap.txt.gz
+M2610,GSM2132920,whole blood,C57BL/6,26,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132920/suppl/GSM2132920_M2610.overlap.txt.gz
+M2801,GSM2132921,whole blood,C57BL/6,28,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132921/suppl/GSM2132921_M2801.overlap.txt.gz
+M2802,GSM2132922,whole blood,C57BL/6,28,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132922/suppl/GSM2132922_M2802.overlap.txt.gz
+M2804,GSM2132923,whole blood,C57BL/6,28,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132923/suppl/GSM2132923_M2804.overlap.txt.gz
+M2805,GSM2132924,whole blood,C57BL/6,28,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132924/suppl/GSM2132924_M2805.overlap.txt.gz
+M2806,GSM2132925,whole blood,C57BL/6,28,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132925/suppl/GSM2132925_M2806.overlap.txt.gz
+M2807,GSM2132926,whole blood,C57BL/6,28,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132926/suppl/GSM2132926_M2807.overlap.txt.gz
+M2808,GSM2132927,whole blood,C57BL/6,28,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132927/suppl/GSM2132927_M2808.overlap.txt.gz
+M2809,GSM2132928,whole blood,C57BL/6,28,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132928/suppl/GSM2132928_M2809.overlap.txt.gz
+M2810,GSM2132929,whole blood,C57BL/6,28,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132929/suppl/GSM2132929_M2810.overlap.txt.gz
+M3001,GSM2132930,whole blood,C57BL/6,30,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132930/suppl/GSM2132930_M3001.overlap.txt.gz
+M3002,GSM2132931,whole blood,C57BL/6,30,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132931/suppl/GSM2132931_M3002.overlap.txt.gz
+M3003,GSM2132932,whole blood,C57BL/6,30,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132932/suppl/GSM2132932_M3003.overlap.txt.gz
+M3004,GSM2132933,whole blood,C57BL/6,30,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132933/suppl/GSM2132933_M3004.overlap.txt.gz
+M3005,GSM2132934,whole blood,C57BL/6,30,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132934/suppl/GSM2132934_M3005.overlap.txt.gz
+M3006,GSM2132935,whole blood,C57BL/6,30,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132935/suppl/GSM2132935_M3006.overlap.txt.gz
+M3007,GSM2132936,whole blood,C57BL/6,30,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132936/suppl/GSM2132936_M3007.overlap.txt.gz
+M3009,GSM2132937,whole blood,C57BL/6,30,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132937/suppl/GSM2132937_M3009.overlap.txt.gz
+M3010,GSM2132938,whole blood,C57BL/6,30,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132938/suppl/GSM2132938_M3010.overlap.txt.gz
+M3204,GSM2132939,whole blood,C57BL/6,32,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132939/suppl/GSM2132939_M3204.overlap.txt.gz
+M3205,GSM2132940,whole blood,C57BL/6,32,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132940/suppl/GSM2132940_M3205.overlap.txt.gz
+M3206,GSM2132941,whole blood,C57BL/6,32,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132941/suppl/GSM2132941_M3206.overlap.txt.gz
+M3207,GSM2132942,whole blood,C57BL/6,32,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132942/suppl/GSM2132942_M3207.overlap.txt.gz
+M3208,GSM2132943,whole blood,C57BL/6,32,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132943/suppl/GSM2132943_M3208.overlap.txt.gz
+M3209,GSM2132944,whole blood,C57BL/6,32,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132944/suppl/GSM2132944_M3209.overlap.txt.gz
+M3210,GSM2132945,whole blood,C57BL/6,32,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132945/suppl/GSM2132945_M3210.overlap.txt.gz
+M3401,GSM2132946,whole blood,C57BL/6,34,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132946/suppl/GSM2132946_M3401.overlap.txt.gz
+M3402,GSM2132947,whole blood,C57BL/6,34,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132947/suppl/GSM2132947_M3402.overlap.txt.gz
+M3403,GSM2132948,whole blood,C57BL/6,34,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132948/suppl/GSM2132948_M3403.overlap.txt.gz
+M3404,GSM2132949,whole blood,C57BL/6,34,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132949/suppl/GSM2132949_M3404.overlap.txt.gz
+M3405,GSM2132950,whole blood,C57BL/6,34,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132950/suppl/GSM2132950_M3405.overlap.txt.gz
+M3406,GSM2132951,whole blood,C57BL/6,34,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132951/suppl/GSM2132951_M3406.overlap.txt.gz
+M3408,GSM2132952,whole blood,C57BL/6,34,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132952/suppl/GSM2132952_M3408.overlap.txt.gz
+M3409,GSM2132953,whole blood,C57BL/6,34,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132953/suppl/GSM2132953_M3409.overlap.txt.gz
+M3410,GSM2132954,whole blood,C57BL/6,34,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132954/suppl/GSM2132954_M3410.overlap.txt.gz
+M3501,GSM2132955,whole blood,C57BL/6,35,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132955/suppl/GSM2132955_M3501.overlap.txt.gz
+M3501R,GSM2132956,whole blood,C57BL/6,35,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132956/suppl/GSM2132956_M3501R.overlap.txt.gz
+M3502,GSM2132957,whole blood,C57BL/6,35,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132957/suppl/GSM2132957_M3502.overlap.txt.gz
+M3502R,GSM2132958,whole blood,C57BL/6,35,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132958/suppl/GSM2132958_M3502R.overlap.txt.gz
+M3503,GSM2132959,whole blood,C57BL/6,35,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132959/suppl/GSM2132959_M3503.overlap.txt.gz
+M3503R,GSM2132960,whole blood,C57BL/6,35,Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132960/suppl/GSM2132960_M3503R.overlap.txt.gz
+MIPSK1,GSM2132961,iPSCs from kidney fibroblasts,Derived from K1,2.5 (at isolation),Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132961/suppl/GSM2132961_mipsk1.overlap.txt.gz
+MIPSK2,GSM2132962,iPSCs from kidney fibroblasts,Derived from K2,2.5 (at isolation),Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132962/suppl/GSM2132962_mipsk2.overlap.txt.gz
+MIPSK3,GSM2132963,iPSCs from kidney fibroblasts,Derived from K3,2.5 (at isolation),Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132963/suppl/GSM2132963_mipsk3.overlap.txt.gz
+MIPSL1,GSM2132964,iPSCs from lung fibroblasts,Derived from L1,2.5 (at isolation),Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132964/suppl/GSM2132964_mipsL1.overlap.txt.gz
+MIPSL2,GSM2132965,iPSCs from lung fibroblasts,Derived from L2,2.5 (at isolation),Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132965/suppl/GSM2132965_mipsL2.overlap.txt.gz
+MIPSL3,GSM2132966,iPSCs from lung fibroblasts,Derived from L3,2.5 (at isolation),Male,Wild Type,standard,ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2132nnn/GSM2132966/suppl/GSM2132966_mipsL3.overlap.txt.gz

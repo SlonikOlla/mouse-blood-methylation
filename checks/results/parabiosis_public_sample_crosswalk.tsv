@@ -1,0 +1,33 @@
+geo_accession	mouseid	age (years)	source_name_ch1	RRBS sample ID	publisher_sample_ID	Type	RRBS library No.	microarray sample ID	RNA-seq sample ID	Tissue Type	Microarray platform Type	publisher_age_months	publisher_RRBS_outlier	Sample per group RRBS	Sample per group Microarray
+GSM7501794	YoungIso6	0.5	Young isochronic parabiosis	BldBZ11	B-662-1	Young isochronic	9	NA	NA	blood	40K	6	False	6	NA
+GSM7501795	YoungIso7	0.5	Young isochronic parabiosis	BldBZ12	B-662-2	Young isochronic	6	NA	NA	blood	40K	6	False	6	NA
+GSM7501796	YoungIso8	0.5	Young isochronic parabiosis	BldBZ13	B-769-1	Young isochronic	7	NA	NA	blood	40K	6	False	6	NA
+GSM7501797	YoungIso9	0.5	Young isochronic parabiosis	BldBZ14	B-769-2	Young isochronic	9	NA	NA	blood	40K	6	False	6	NA
+GSM7501798	YoungIso10	0.5	Young isochronic parabiosis	BldBZ15	B-626-1a	Young isochronic	8	NA	NA	blood	40K	6	False	6	NA
+GSM7501799	YoungIso11	0.5	Young isochronic parabiosis	BldBZ16	B-626-2b	Young isochronic	7	NA	NA	blood	40K	6	False	6	NA
+GSM7501800	YoungIsoRec3	0.666666667	Young isochronic recovery	BldBZ21	B-769-3	Young isochronic Detach	6	NA	NA	blood	40K	8	False	6	NA
+GSM7501801	YoungIsoRec4	0.666666667	Young isochronic recovery	BldBZ22	B-769-4	Young isochronic Detach	6	NA	NA	blood	40K	8	False	6	NA
+GSM7501802	YoungIsoRec7	0.666666667	Young isochronic recovery	BldBZ23	B-769-5	Young isochronic Detach	7	NA	NA	blood	40K	8	False	6	NA
+GSM7501803	YoungIsoRec8	0.666666667	Young isochronic recovery	BldBZ24	B-769-6	Young isochronic Detach	7	NA	NA	blood	40K	8	False	6	NA
+GSM7501804	YoungIsoRec9	0.666666667	Young isochronic recovery	BldBZ25	B-769-7	Young isochronic Detach	8	NA	NA	blood	40K	8	False	6	NA
+GSM7501805	YoungIsoRec10	0.666666667	Young isochronic recovery	BldBZ26	B-769-8	Young isochronic Detach	9	NA	NA	blood	40K	8	False	6	NA
+GSM7501806	OldIso7	2.0	Old isochronic parabiosis	BldBZ31	B-1299165-1	Old isochronic	9	NA	NA	blood	40K	23	False	4	NA
+GSM7501807	OldIso8	2.0	Old isochronic parabiosis	BldBZ32	B-1299165-2	Old isochronic	6	NA	NA	blood	40K	23	False	4	NA
+GSM7501808	OldIso9	2.0	Old isochronic parabiosis	BldBZ33	B-1299165-3	Old isochronic	7	NA	NA	blood	40K	23	False	4	NA
+GSM7501809	OldIso10	2.0	Old isochronic parabiosis	BldBZ34	B-1299165-4	Old isochronic	9	NA	NA	blood	40K	23	False	4	NA
+GSM7501810	OldIso11	2.0	Old isochronic parabiosis	BldBZ35	B-1299165-5	Old isochronic	8	NA	NA	blood	40K	23	True	4	NA
+GSM7501811	OldIsoRec8	2.166666667	Old isochronic recovery	BldBZ41	B-163-1	Old isochronic Detach	6	NA	NA	blood	40K	25	False	4	NA
+GSM7501812	OldIsoRec1	2.166666667	Old isochronic recovery	BldBZ42	B-165-1	Old isochronic Detach	6	NA	NA	blood	40K	25	False	4	NA
+GSM7501813	OldIsoRec3	2.166666667	Old isochronic recovery	BldBZ43	B-165-3	Old isochronic Detach	7	NA	NA	blood	40K	25	False	4	NA
+GSM7501814	OldIsoRec4	2.166666667	Old isochronic recovery	BldBZ44	B-165-4	Old isochronic Detach	8	NA	NA	blood	40K	25	True	4	NA
+GSM7501815	OldIsoRec9	2.166666667	Old isochronic recovery	BldBZ45	B-1299163-1	Old isochronic Detach	9	NA	NA	blood	40K	25	False	4	NA
+GSM7501816	OldHet6	2.0	Old heterochronic parabiosis	BldBZ51	B-018-1	Old heterochronic	6	NA	NA	blood	40K	23	False	5	NA
+GSM7501817	OldHet1	2.0	Old heterochronic parabiosis	BldBZ52	B-018-2	Old heterochronic	9	NA	NA	blood	40K	23	False	5	NA
+GSM7501818	OldHet2	2.0	Old heterochronic parabiosis	BldBZ53	B-018-3	Old heterochronic	7	NA	NA	blood	40K	23	False	5	NA
+GSM7501819	OldHet3	2.0	Old heterochronic parabiosis	BldBZ54	B-018-4	Old heterochronic	8	NA	NA	blood	40K	23	False	5	NA
+GSM7501820	OldHet4	2.0	Old heterochronic parabiosis	BldBZ55	B-018-5	Old heterochronic	8	NA	NA	blood	40K	23	False	5	NA
+GSM7501821	OldHetRec1	2.166666667	Old heterochronic recovery	BldBZ61	B-021-1	Old heterochronic Detach	6	NA	NA	blood	40K	25	False	5	NA
+GSM7501822	OldHetRec2	2.166666667	Old heterochronic recovery	BldBZ62	B-021-2	Old heterochronic Detach	9	NA	NA	blood	40K	25	False	5	NA
+GSM7501823	OldHetRec4	2.166666667	Old heterochronic recovery	BldBZ64	B-021-4	Old heterochronic Detach	7	NA	NA	blood	40K	25	False	5	NA
+GSM7501824	OldHetRec5	2.166666667	Old heterochronic recovery	BldBZ65	B-021-5	Old heterochronic Detach	8	NA	NA	blood	40K	25	False	5	NA
+GSM7501825	OldHetRec6	2.166666667	Old heterochronic recovery	BldBZ66	B-021-6	Old heterochronic Detach	8	NA	NA	blood	40K	25	False	5	NA

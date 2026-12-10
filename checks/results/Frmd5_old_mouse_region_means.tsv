@@ -1,0 +1,21 @@
+gsm	mouseid	stage	batch	exposure	beta	young_partner
+GSM7501806	OldIso7	parabiosis	HC2WYCCX2_L7	Old isochronic parabiosis	75.33333333333334	False
+GSM7501807	OldIso8	parabiosis	HC2WYCCX2_L4	Old isochronic parabiosis	74.8969298245614	False
+GSM7501808	OldIso9	parabiosis	HC2WYCCX2_L5	Old isochronic parabiosis	85.80048661800487	False
+GSM7501809	OldIso10	parabiosis	HC2WYCCX2_L7	Old isochronic parabiosis	63.58047016274863	False
+GSM7501810	OldIso11	parabiosis	HC2WYCCX2_L6	Old isochronic parabiosis	82.62319878990527	False
+GSM7501811	OldIsoRec8	recovery	HC2WYCCX2_L4	Old isochronic recovery	66.70465337132005	False
+GSM7501812	OldIsoRec1	recovery	HC2WYCCX2_L4	Old isochronic recovery	82.73277950848043	False
+GSM7501813	OldIsoRec3	recovery	HC2WYCCX2_L5	Old isochronic recovery	70.17236686927333	False
+GSM7501814	OldIsoRec4	recovery	HC2WYCCX2_L6	Old isochronic recovery	85.19282532294275	False
+GSM7501815	OldIsoRec9	recovery	HC2WYCCX2_L7	Old isochronic recovery	62.52509518864658	False
+GSM7501816	OldHet6	parabiosis	HC2WYCCX2_L4	Old heterochronic parabiosis	75.20466337056705	True
+GSM7501817	OldHet1	parabiosis	HC2WYCCX2_L7	Old heterochronic parabiosis	88.0	True
+GSM7501818	OldHet2	parabiosis	HC2WYCCX2_L5	Old heterochronic parabiosis	85.02110523430319	True
+GSM7501819	OldHet3	parabiosis	HC2WYCCX2_L6	Old heterochronic parabiosis	87.73085809895626	True
+GSM7501820	OldHet4	parabiosis	HC2WYCCX2_L6	Old heterochronic parabiosis	85.26537698412699	True
+GSM7501821	OldHetRec1	recovery	HC2WYCCX2_L4	Old heterochronic recovery	91.22610349314382	True
+GSM7501822	OldHetRec2	recovery	HC2WYCCX2_L7	Old heterochronic recovery	90.31182795698925	True
+GSM7501823	OldHetRec4	recovery	HC2WYCCX2_L5	Old heterochronic recovery	77.74488188976378	True
+GSM7501824	OldHetRec5	recovery	HC2WYCCX2_L6	Old heterochronic recovery	83.19881525360977	True
+GSM7501825	OldHetRec6	recovery	HC2WYCCX2_L6	Old heterochronic recovery	88.7795918367347	True
